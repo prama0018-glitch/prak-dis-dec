@@ -6,7 +6,7 @@
 | **Mata Kuliah** | Praktikum Sistem Terdistribusi dan Terdesentralisasi |
 
 
-## 2. Dasar Teori
+## 1. Dasar Teori
 
 ### Arsitektur Microservices
 
@@ -62,7 +62,7 @@ SQLite adalah database relasional berbasis satu file (`departemen-sdm.db`) tanpa
 
 ---
 
-## 3. Alat dan Lingkungan
+## 2. Alat dan Lingkungan
 
 | Komponen | Keterangan |
 |---|---|
@@ -89,7 +89,7 @@ modul9/
 
 ---
 
-## 4. Pembahasan Hasil Praktikum
+## 3. Pembahasan Hasil Praktikum
 
 ###  Persiapan Lingkungan
 
@@ -210,7 +210,7 @@ Client membuka channel tidak aman ke `localhost:50051`, membuat `SdmServiceStub`
 
 # TUGAS
 
-## 5. Tugas 1: GraphQL Endpoint untuk Tabel SDM
+## 4. Tugas 1: GraphQL Endpoint untuk Tabel SDM
 
 **Soal.** Buat GraphQL endpoint untuk tabel (1 primary key; tipe INT, CHAR, VARCHAR, BOOLEAN, FLOAT) dan berikan contoh akses client untuk mengambil semua data.
 
@@ -258,7 +258,7 @@ Hasil ini menunjukkan semua data pada tabel berhasil diambil lewat GraphQL, dan 
 
 ---
 
-## 6. Tugas 2: gRPC untuk Tabel SDM
+## 5. Tugas 2: gRPC untuk Tabel SDM
 
 **Soal.** Buat `service.proto` untuk semua data tersebut, kompilasi, buat gRPC server, lalu berikan contoh gRPC client untuk mengambil salah satu data.
 
@@ -351,7 +351,7 @@ Seluruh field (INT, CHAR/VARCHAR, BOOLEAN, FLOAT) berhasil dikirim melalui proto
 
 ---
 
-## 7. Analisis
+## 6. Analisis
 
 1. **Cara client meminta data.** Pada GraphQL, client menulis query yang menyebut field yang diinginkan, sehingga response dapat disesuaikan (Gambar 8 hanya mengambil tiga field, Gambar Tugas 1d mengambil lima). Pada gRPC, bentuk response sudah tetap sesuai `service.proto`.
 2. **Peran skema dan kontrak.** GraphQL memakai skema dari class Strawberry, sedangkan gRPC memakai file proto yang dikompilasi menjadi stub. Dua sisi gRPC harus memakai proto yang sama (Gambar Tugas 2g).
@@ -361,7 +361,7 @@ Seluruh field (INT, CHAR/VARCHAR, BOOLEAN, FLOAT) berhasil dikirim melalui proto
 
 ---
 
-## 8. Kesimpulan
+## 7. Kesimpulan
 
 1. Arsitektur microservices memisahkan frontend dan backend dalam bentuk service yang saling berkomunikasi lewat jaringan. Praktikum ini mengimplementasikannya dengan GraphQL dan gRPC.
 2. Server GraphQL berhasil dibuat menggunakan Strawberry dan SQLModel pada tabel `sdm` dengan tipe INT, CHAR, VARCHAR, BOOLEAN, dan FLOAT. Server dapat diuji lewat GraphQL Explorer dan diakses oleh client `gql`, yang berhasil mengambil seluruh data.
