@@ -5,9 +5,6 @@
 |---|---|
 | **Mata Kuliah** | Praktikum Sistem Terdistribusi dan Terdesentralisasi |
 
-> Letakkan file ini sejajar dengan folder `Images/` agar semua gambar tampil.
-
----
 
 ## 2. Dasar Teori
 
